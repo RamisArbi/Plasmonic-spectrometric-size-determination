@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+matplotlib
+openpyxl
+ipympl
+ipywidgets
+ipykernel
+jupyterlab
